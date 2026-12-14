@@ -22009,3 +22009,16 @@ continue appending new entries below as usual.
 [2026-12-13 13:18:18] Facebook Story posted! ID: 1796046892526278
 [2026-12-13 13:18:18] TikTok posting is disabled (TIKTOK_ENABLED=false). Skipping.
 [2026-12-13 13:18:18] All done. Final state saved.
+[2026-12-14 04:27:19] Feed interval/cap check passed - Nairobi hour: 07.
+[2026-12-14 04:27:19] --- Starting Instagram + Facebook post ---
+[2026-12-14 04:27:20] Instagram token OK - account: @lepiquefashions (ID: 1889041611321657)
+[2026-12-14 04:27:20] Caption: 📍 G16 (Ground Floor) & B35 (Basement) – Platinum Plaza, Tom Mboya St, Nairobi
+📞 
+[2026-12-14 04:27:20] Checking media folder: /home/runner/work/lepique-instagram-posts/lepique-instagram-posts/media
+[2026-12-14 04:27:20] Media categories (14): ['photos/Bodysuits', 'photos/Cargo Jeans', 'photos/Denim Jackets', 'photos/Flare Jeans', 'photos/Leather Jackets', 'photos/Mom jeans', 'photos/Printed Jeans', 'photos/Ripped Jeans', 'photos/Skinny Jeans', 'photos/Straight Jeans', 'photos/T-Shirts and Long-Sleeve Tops', 'photos/Three-quarter jeans', 'photos/Wide Leg Jeans', 'videos']
+[2026-12-14 04:27:20] Selected from 'photos/T-Shirts and Long-Sleeve Tops': 8b9a50f6-7167-4310-93bc-0159ff55b89b.jpg
+[2026-12-14 04:27:20] Selected media: 8b9a50f6-7167-4310-93bc-0159ff55b89b.jpg
+[2026-12-14 04:27:20] Media URL: https://lawrencebiwott.github.io/lepique-instagram-posts/media/photos/T-Shirts%20and%20Long-Sleeve%20Tops/8b9a50f6-7167-4310-93bc-0159ff55b89b.jpg
+[2026-12-14 04:27:20] Uploading image to Instagram...
+[2026-12-14 04:27:20] Alt text: Ladies ladies fashion - Lepique Fashions Nairobi
+[2026-12-14 04:27:50] Error: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)
