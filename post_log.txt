@@ -22117,3 +22117,43 @@ continue appending new entries below as usual.
 [2026-12-16 07:29:23] Facebook Story posted! ID: 1031027036093137
 [2026-12-16 07:29:23] TikTok posting is disabled (TIKTOK_ENABLED=false). Skipping.
 [2026-12-16 07:29:23] All done. Final state saved.
+[2026-12-16 18:13:11] Feed interval/cap check passed - Nairobi hour: 21.
+[2026-12-16 18:13:11] --- Starting Instagram + Facebook post ---
+[2026-12-16 18:13:12] Instagram token OK - account: @lepiquefashions (ID: 1889041611321657)
+[2026-12-16 18:13:12] Caption: 📍 G16 (Ground Floor) & B35 (Basement) – Platinum Plaza, Tom Mboya St, Nairobi
+📞 
+[2026-12-16 18:13:12] Checking media folder: /home/runner/work/lepique-instagram-posts/lepique-instagram-posts/media
+[2026-12-16 18:13:12] Media categories (14): ['photos/Bodysuits', 'photos/Cargo Jeans', 'photos/Denim Jackets', 'photos/Flare Jeans', 'photos/Leather Jackets', 'photos/Mom jeans', 'photos/Printed Jeans', 'photos/Ripped Jeans', 'photos/Skinny Jeans', 'photos/Straight Jeans', 'photos/T-Shirts and Long-Sleeve Tops', 'photos/Three-quarter jeans', 'photos/Wide Leg Jeans', 'videos']
+[2026-12-16 18:13:12] Selected from 'videos': lepique-video-29.mp4
+[2026-12-16 18:13:12] Selected media: lepique-video-29.mp4
+[2026-12-16 18:13:12] Media URL: https://lawrencebiwott.github.io/lepique-instagram-posts/media/videos/lepique-video-29.mp4
+[2026-12-16 18:13:12] Uploading video/reel to Instagram...
+[2026-12-16 18:13:13] Waiting for Instagram processing...
+[2026-12-16 18:13:14] Container status: IN_PROGRESS
+[2026-12-16 18:13:19] Container status: IN_PROGRESS
+[2026-12-16 18:13:24] Container status: IN_PROGRESS
+[2026-12-16 18:13:30] Container status: IN_PROGRESS
+[2026-12-16 18:13:35] Container status: IN_PROGRESS
+[2026-12-16 18:13:40] Container status: FINISHED
+[2026-12-16 18:13:50] Container ID: 18585038188073384
+[2026-12-16 18:14:00] Instagram feed post successful! ID: 18350368516279498
+[2026-12-16 18:14:00] State saved after Instagram post. Feed posts today: 2/48.
+[2026-12-16 18:14:00] Posting to Instagram Stories...
+[2026-12-16 18:14:01] Waiting for Instagram processing...
+[2026-12-16 18:14:01] Container status: IN_PROGRESS
+[2026-12-16 18:14:07] Container status: IN_PROGRESS
+[2026-12-16 18:14:12] Container status: IN_PROGRESS
+[2026-12-16 18:14:17] Container status: IN_PROGRESS
+[2026-12-16 18:14:22] Container status: IN_PROGRESS
+[2026-12-16 18:14:28] Container status: FINISHED
+[2026-12-16 18:14:46] Instagram Story posted! ID: 17987953172900465
+[2026-12-16 18:14:46] --- Posting to Facebook ---
+[2026-12-16 18:14:46] Uploading video to Facebook feed...
+[2026-12-16 18:14:52] Facebook feed post successful! ID: 1205021485320334
+[2026-12-16 18:14:52] FB Story video frame extracted and resized to 1080x1920.
+[2026-12-16 18:14:54] FB Story frame URL: https://lawrencebiwott.github.io/lepique-instagram-posts/media/photos/fb_story_frame.jpg - waiting for GitHub Pages to deploy...
+[2026-12-16 18:14:59] FB Story frame live after 5s.
+[2026-12-16 18:14:59] Posting video-frame photo to Facebook Stories...
+[2026-12-16 18:15:04] Facebook Story posted! ID: 1623585656189646
+[2026-12-16 18:15:04] TikTok posting is disabled (TIKTOK_ENABLED=false). Skipping.
+[2026-12-16 18:15:04] All done. Final state saved.
