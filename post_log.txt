@@ -22414,3 +22414,58 @@ continue appending new entries below as usual.
 [2026-12-18 12:49:26] Facebook Story posted! ID: 1782873993400564
 [2026-12-18 12:49:26] TikTok posting is disabled (TIKTOK_ENABLED=false). Skipping.
 [2026-12-18 12:49:26] All done. Final state saved.
+[2026-12-18 17:54:55] Feed interval/cap check passed - Nairobi hour: 20.
+[2026-12-18 17:54:55] --- Starting Instagram + Facebook post ---
+[2026-12-18 17:54:55] Instagram token OK - account: @lepiquefashions (ID: 1889041611321657)
+[2026-12-18 17:54:55] Caption: 📍 G16 (Ground Floor) & B35 (Basement) – Platinum Plaza, Tom Mboya St, Nairobi
+📞 
+[2026-12-18 17:54:55] Checking media folder: /home/runner/work/lepique-instagram-posts/lepique-instagram-posts/media
+[2026-12-18 17:54:55] Media categories (14): ['photos/Bodysuits', 'photos/Cargo Jeans', 'photos/Denim Jackets', 'photos/Flare Jeans', 'photos/Leather Jackets', 'photos/Mom jeans', 'photos/Printed Jeans', 'photos/Ripped Jeans', 'photos/Skinny Jeans', 'photos/Straight Jeans', 'photos/T-Shirts and Long-Sleeve Tops', 'photos/Three-quarter jeans', 'photos/Wide Leg Jeans', 'videos']
+[2026-12-18 17:54:55] Selected from 'videos': lepique-video-11-transition.mp4
+[2026-12-18 17:54:55] Selected media: lepique-video-11-transition.mp4
+[2026-12-18 17:54:55] Media URL: https://lawrencebiwott.github.io/lepique-instagram-posts/media/videos/lepique-video-11-transition.mp4
+[2026-12-18 17:54:55] Uploading video/reel to Instagram...
+[2026-12-18 17:54:56] Waiting for Instagram processing...
+[2026-12-18 17:54:56] Container status: IN_PROGRESS
+[2026-12-18 17:55:01] Container status: IN_PROGRESS
+[2026-12-18 17:55:06] Container status: IN_PROGRESS
+[2026-12-18 17:55:12] Container status: IN_PROGRESS
+[2026-12-18 17:55:17] Container status: IN_PROGRESS
+[2026-12-18 17:55:22] Container status: IN_PROGRESS
+[2026-12-18 17:55:27] Container status: IN_PROGRESS
+[2026-12-18 17:55:32] Container status: IN_PROGRESS
+[2026-12-18 17:55:37] Container status: IN_PROGRESS
+[2026-12-18 17:55:43] Container status: IN_PROGRESS
+[2026-12-18 17:55:48] Container status: IN_PROGRESS
+[2026-12-18 17:55:53] Container status: IN_PROGRESS
+[2026-12-18 17:55:58] Container status: IN_PROGRESS
+[2026-12-18 17:56:03] Container status: FINISHED
+[2026-12-18 17:56:13] Container ID: 18585651742073384
+[2026-12-18 17:56:23] Instagram feed post successful! ID: 18062260541574102
+[2026-12-18 17:56:23] State saved after Instagram post. Feed posts today: 5/48.
+[2026-12-18 17:56:23] Posting to Instagram Stories...
+[2026-12-18 17:56:24] Waiting for Instagram processing...
+[2026-12-18 17:56:24] Container status: IN_PROGRESS
+[2026-12-18 17:56:29] Container status: IN_PROGRESS
+[2026-12-18 17:56:35] Container status: IN_PROGRESS
+[2026-12-18 17:56:40] Container status: IN_PROGRESS
+[2026-12-18 17:56:45] Container status: IN_PROGRESS
+[2026-12-18 17:56:50] Container status: IN_PROGRESS
+[2026-12-18 17:56:55] Container status: IN_PROGRESS
+[2026-12-18 17:57:00] Container status: IN_PROGRESS
+[2026-12-18 17:57:06] Container status: IN_PROGRESS
+[2026-12-18 17:57:11] Container status: IN_PROGRESS
+[2026-12-18 17:57:16] Container status: IN_PROGRESS
+[2026-12-18 17:57:21] Container status: IN_PROGRESS
+[2026-12-18 17:57:27] Container status: FINISHED
+[2026-12-18 17:57:45] Instagram Story posted! ID: 18165843547503087
+[2026-12-18 17:57:45] --- Posting to Facebook ---
+[2026-12-18 17:57:45] Uploading video to Facebook feed...
+[2026-12-18 17:57:49] Facebook feed post successful! ID: 992506533739080
+[2026-12-18 17:57:50] FB Story video frame extracted and resized to 1080x1920.
+[2026-12-18 17:57:52] FB Story frame URL: https://lawrencebiwott.github.io/lepique-instagram-posts/media/photos/fb_story_frame.jpg - waiting for GitHub Pages to deploy...
+[2026-12-18 17:57:57] FB Story frame live after 5s.
+[2026-12-18 17:57:57] Posting video-frame photo to Facebook Stories...
+[2026-12-18 17:58:02] Facebook Story posted! ID: 29315858944752169
+[2026-12-18 17:58:02] TikTok posting is disabled (TIKTOK_ENABLED=false). Skipping.
+[2026-12-18 17:58:02] All done. Final state saved.
