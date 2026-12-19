@@ -22563,3 +22563,34 @@ continue appending new entries below as usual.
 [2026-12-19 05:49:23] Facebook Story posted! ID: 1066596023122834
 [2026-12-19 05:49:23] TikTok posting is disabled (TIKTOK_ENABLED=false). Skipping.
 [2026-12-19 05:49:23] All done. Final state saved.
+[2026-12-19 11:04:43] Feed interval/cap check passed - Nairobi hour: 14.
+[2026-12-19 11:04:43] --- Starting Instagram + Facebook post ---
+[2026-12-19 11:04:43] Instagram token OK - account: @lepiquefashions (ID: 1889041611321657)
+[2026-12-19 11:04:43] Caption: 📍 G16 (Ground Floor) & B35 (Basement) – Platinum Plaza, Tom Mboya St, Nairobi
+📞 
+[2026-12-19 11:04:43] Checking media folder: /home/runner/work/lepique-instagram-posts/lepique-instagram-posts/media
+[2026-12-19 11:04:43] Media categories (14): ['photos/Bodysuits', 'photos/Cargo Jeans', 'photos/Denim Jackets', 'photos/Flare Jeans', 'photos/Leather Jackets', 'photos/Mom jeans', 'photos/Printed Jeans', 'photos/Ripped Jeans', 'photos/Skinny Jeans', 'photos/Straight Jeans', 'photos/T-Shirts and Long-Sleeve Tops', 'photos/Three-quarter jeans', 'photos/Wide Leg Jeans', 'videos']
+[2026-12-19 11:04:43] Selected from 'photos/Skinny Jeans': lepique-skinny-11-black.jpeg
+[2026-12-19 11:04:43] Selected media: lepique-skinny-11-black.jpeg
+[2026-12-19 11:04:43] Media URL: https://lawrencebiwott.github.io/lepique-instagram-posts/media/photos/Skinny%20Jeans/lepique-skinny-11-black.jpeg
+[2026-12-19 11:04:43] Uploading image to Instagram...
+[2026-12-19 11:04:43] Alt text: Ladies black skinny jeans - Lepique Fashions Nairobi
+[2026-12-19 11:04:49] Waiting for Instagram processing...
+[2026-12-19 11:04:49] Container status: FINISHED
+[2026-12-19 11:04:59] Container ID: 18585855262073384
+[2026-12-19 11:05:03] Instagram feed post successful! ID: 18121817015119914
+[2026-12-19 11:05:03] State saved after Instagram post. Feed posts today: 4/48.
+[2026-12-19 11:05:03] Story image resized to 1080x1920 -> photos/story_temp.jpg
+[2026-12-19 11:05:05] Story URL: https://lawrencebiwott.github.io/lepique-instagram-posts/media/photos/story_temp.jpg - waiting for GitHub Pages to deploy...
+[2026-12-19 11:06:31] Story image live after 85s.
+[2026-12-19 11:06:31] Posting to Instagram Stories...
+[2026-12-19 11:06:35] Waiting for Instagram processing...
+[2026-12-19 11:06:35] Container status: FINISHED
+[2026-12-19 11:06:48] Instagram Story posted! ID: 17952240759381480
+[2026-12-19 11:06:48] --- Posting to Facebook ---
+[2026-12-19 11:06:48] Uploading photo to Facebook feed...
+[2026-12-19 11:06:52] Facebook feed post successful! ID: 1889041611321657_1607042801458763
+[2026-12-19 11:06:52] Posting photo to Facebook Stories...
+[2026-12-19 11:06:56] Facebook Story posted! ID: 2276502489574414
+[2026-12-19 11:06:56] TikTok posting is disabled (TIKTOK_ENABLED=false). Skipping.
+[2026-12-19 11:06:56] All done. Final state saved.
