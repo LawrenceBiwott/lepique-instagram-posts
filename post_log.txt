@@ -24017,3 +24017,36 @@ continue appending new entries below as usual.
 [2026-12-29 08:54:03] Facebook Story posted! ID: 2675405726259440
 [2026-12-29 08:54:03] TikTok posting is disabled (TIKTOK_ENABLED=false). Skipping.
 [2026-12-29 08:54:03] All done. Final state saved.
+[2026-12-29 17:06:02] Feed interval/cap check passed - Nairobi hour: 20.
+[2026-12-29 17:06:02] --- Starting Instagram + Facebook post ---
+[2026-12-29 17:06:02] Instagram token OK - account: @lepiquefashions (ID: 1889041611321657)
+[2026-12-29 17:06:02] Caption: 📍 G16 (Ground Floor) & B35 (Basement) – Platinum Plaza, Tom Mboya St, Nairobi
+📞 
+[2026-12-29 17:06:02] Checking media folder: /home/runner/work/lepique-instagram-posts/lepique-instagram-posts/media
+[2026-12-29 17:06:02] Media categories (14): ['photos/Bodysuits', 'photos/Cargo Jeans', 'photos/Denim Jackets', 'photos/Flare Jeans', 'photos/Leather Jackets', 'photos/Mom jeans', 'photos/Printed Jeans', 'photos/Ripped Jeans', 'photos/Skinny Jeans', 'photos/Straight Jeans', 'photos/T-Shirts and Long-Sleeve Tops', 'photos/Three-quarter jeans', 'photos/Wide Leg Jeans', 'videos']
+[2026-12-29 17:06:02] Selected from 'photos/T-Shirts and Long-Sleeve Tops': b4d0e4c2-61c8-44a6-996d-85093333c679.jpg
+[2026-12-29 17:06:02] Selected media: b4d0e4c2-61c8-44a6-996d-85093333c679.jpg
+[2026-12-29 17:06:02] Media URL: https://lawrencebiwott.github.io/lepique-instagram-posts/media/photos/T-Shirts%20and%20Long-Sleeve%20Tops/b4d0e4c2-61c8-44a6-996d-85093333c679.jpg
+[2026-12-29 17:06:02] Uploading image to Instagram...
+[2026-12-29 17:06:02] Alt text: Ladies ladies fashion - Lepique Fashions Nairobi
+[2026-12-29 17:06:06] Waiting for Instagram processing...
+[2026-12-29 17:06:07] Container status: IN_PROGRESS
+[2026-12-29 17:06:12] Container status: FINISHED
+[2026-12-29 17:06:22] Container ID: 18588970390073384
+[2026-12-29 17:06:25] Instagram feed post successful! ID: 18038072171916144
+[2026-12-29 17:06:25] State saved after Instagram post. Feed posts today: 3/48.
+[2026-12-29 17:06:26] Story image resized to 1080x1920 -> photos/story_temp.jpg
+[2026-12-29 17:06:28] Story URL: https://lawrencebiwott.github.io/lepique-instagram-posts/media/photos/story_temp.jpg - waiting for GitHub Pages to deploy...
+[2026-12-29 17:07:54] Story image live after 85s.
+[2026-12-29 17:07:54] Posting to Instagram Stories...
+[2026-12-29 17:07:58] Waiting for Instagram processing...
+[2026-12-29 17:07:58] Container status: IN_PROGRESS
+[2026-12-29 17:08:04] Container status: FINISHED
+[2026-12-29 17:08:16] Instagram Story posted! ID: 18096652685228517
+[2026-12-29 17:08:16] --- Posting to Facebook ---
+[2026-12-29 17:08:16] Uploading photo to Facebook feed...
+[2026-12-29 17:08:22] Facebook feed post successful! ID: 1889041611321657_1618304550332588
+[2026-12-29 17:08:22] Posting photo to Facebook Stories...
+[2026-12-29 17:08:27] Facebook Story posted! ID: 1056699003393989
+[2026-12-29 17:08:27] TikTok posting is disabled (TIKTOK_ENABLED=false). Skipping.
+[2026-12-29 17:08:27] All done. Final state saved.
